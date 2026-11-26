@@ -481,3 +481,10 @@ def como_hacemos_tu_fibroscan_en_cig():
         'blog_content/blog/como_hacemos_tu_fibroscan_en_cig.html',
         canonical_url="https://higadograso.mx/blog/como_hacemos_tu_fibroscan_en_cig"
     )
+
+@blog_bp.route('/blog/mitos_y_verdades_de_la_diabetes.html')
+def mitos_y_verdades_de_la_diabetes():
+    return render_template(
+        'blog_content/blog/mitos_y_verdades_de_la_diabetes.html',
+        canonical_url="https://higadograso.mx/blog/mitos_y_verdades_de_la_diabetes"
+    )
