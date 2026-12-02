@@ -488,3 +488,10 @@ def mitos_y_verdades_de_la_diabetes():
         'blog_content/blog/mitos_y_verdades_de_la_diabetes.html',
         canonical_url="https://higadograso.mx/blog/mitos_y_verdades_de_la_diabetes"
     )
+
+@blog_bp.route('/blog/que_tiene_que_ver_el_pancreas_con_la_diabetes.html')
+def que_tiene_que_ver_el_pancreas_con_la_diabetes():
+    return render_template(
+        'blog_content/blog/que_tiene_que_ver_el_pancreas_con_la_diabetes.html',
+        canonical_url="https://higadograso.mx/blog/que_tiene_que_ver_el_pancreas_con_la_diabetes"
+    )

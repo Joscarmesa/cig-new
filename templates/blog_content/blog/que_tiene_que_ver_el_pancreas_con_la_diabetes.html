@@ -1,0 +1,249 @@
+{% extends 'index.html' %}
+
+{# ---------- HEAD (SEO) ---------- #}
+{% block head %}
+<title>¿Qué tiene que ver el páncreas con la diabetes? — CIG</title>
+<meta name="description"
+      content="Conoce la relación entre el páncreas y la diabetes, cómo funcionan la insulina y el glucagón, qué es la diabetes tipo 3c y cómo cuidar tu salud.">
+<link rel="canonical" href="{{ canonical_url }}">
+{{ super() }}
+{% endblock %}
+
+{# ---------- CONTENIDO PRINCIPAL ---------- #}
+{% block main_content %}
+
+<div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.05s" id="blog-pancreas-diabetes">
+  <div class="container">
+
+    <!-- Encabezado -->
+    <div class="section-title mb-5 text-center">
+      <h5 class="position-relative d-inline-block text-primary text-uppercase">Blog</h5>
+      <h1 class="display-5 mb-0">¿Qué tiene que ver el páncreas con la diabetes?</h1>
+    </div>
+
+    <!-- Introducción -->
+    <section class="bg-light p-4 rounded shadow mb-5 wow fadeIn" data-wow-delay="0.1s">
+      <p class="mb-0">
+        ¿Sabías que tu páncreas trabaja cuando comes, pero también entre comidas y mientras duermes? Este órgano no solo participa en la digestión: también ayuda a mantener el azúcar en tu sangre dentro de un rango adecuado. Para lograrlo produce dos hormonas, la <strong>insulina</strong> y el <strong>glucagón</strong>. Cuando ese equilibrio se altera, el cuerpo tiene dificultades para regular la glucosa, y ahí es donde aparece la diabetes.
+      </p>
+    </section>
+
+    <!-- Imagen principal -->
+    <figure class="text-center mb-5">
+      <img class="img-fluid rounded shadow"
+           src="{{ url_for('static', filename='img/BLOGNOV52026.webp') }}"
+           alt="El páncreas ayuda a mantener el azúcar en tu sangre dentro de un rango adecuado"
+           loading="lazy"
+           style="max-width: 100%; height: auto;">
+    </figure>
+
+    <!-- Funciones del páncreas -->
+    <section class="p-4 rounded shadow mb-5 border wow fadeIn" data-wow-delay="0.15s">
+      <h2 class="h3 text-primary mb-3">El páncreas: más que un órgano digestivo</h2>
+
+      <p class="mb-0">
+        Tu páncreas está ubicado detrás del estómago y cumple dos funciones. Por un lado, produce <strong>enzimas</strong>, sustancias que ayudan a descomponer los alimentos para que el cuerpo pueda aprovecharlos. Por otro lado, produce <strong>hormonas</strong> que viajan por la sangre y ayudan a regular distintas funciones del cuerpo, entre ellas el manejo del azúcar.
+      </p>
+    </section>
+
+    <!-- Insulina y glucagón -->
+    <section class="bg-light p-4 rounded shadow mb-5 wow fadeIn" data-wow-delay="0.2s">
+      <h2 class="h3 text-primary mb-3">Insulina y glucagón: dos hormonas que se equilibran</h2>
+
+      <p class="mb-0">
+        La glucosa es el azúcar que tu cuerpo obtiene de los alimentos y que sus células usan como fuente de energía. Después de comer, pasa a la sangre. Ahí interviene la <strong>insulina</strong>, que produce el páncreas y que ayuda a llevar la glucosa de la sangre hacia las células, donde se usa como energía o se guarda para después. Pero tu cuerpo también necesita glucosa cuando pasan horas sin comer. En ese momento entra en acción el <strong>glucagón</strong>, otra hormona del páncreas que le indica al hígado que libere parte de la glucosa almacenada, ayudando a mantener los niveles de azúcar en la sangre, de modo que tu nivel de glucosa no baje de más. La liberación de glucagón aumenta cuando la glucosa en la sangre disminuye, por ejemplo, entre comidas y durante el ayuno nocturno. Es decir, <strong>la insulina ayuda a bajar la glucosa en la sangre y el glucagón ayuda a subirla cuando hace falta.</strong>
+      </p>
+    </section>
+
+    <!-- Imagen secundaria -->
+    <figure class="text-center mb-5">
+      <img class="img-fluid rounded shadow"
+           src="{{ url_for('static', filename='img/BLOGNOV62026.webp') }}"
+           alt="Diferencias entre la insulina y el glucagón y sus funciones en la regulación de la glucosa en sangre"
+           loading="lazy"
+           style="max-width: 100%; height: auto;">
+    </figure>
+
+    <!-- Páncreas y diabetes -->
+    <section class="p-4 rounded shadow mb-5 border wow fadeIn" data-wow-delay="0.25s">
+      <h2 class="h3 text-primary mb-3">¿Qué ocurre en el páncreas cuando hay diabetes?</h2>
+
+      <p>
+        Depende del tipo de diabetes.
+      </p>
+
+      <p>
+        <strong>Diabetes tipo 1.</strong> El sistema de defensas del cuerpo ataca por error a las células del páncreas que producen insulina. Con el tiempo, el páncreas produce muy poca insulina o ninguna, y la persona necesita recibirla como parte de su tratamiento.
+      </p>
+
+      <p>
+        <strong>Diabetes tipo 2.</strong> Aquí el cuerpo no usa bien la insulina, a esto se le llama resistencia a la insulina. Al principio, el páncreas compensa produciendo más. Con los años, puede dejar de lograr la cantidad necesaria para mantener la glucosa en niveles normales.
+      </p>
+
+      <p class="mb-0">
+        Por eso conviene dejar de lado una idea muy repetida, la diabetes no aparece simplemente por comer azúcar. El azúcar en exceso puede contribuir al sobrepeso, que sí influye en el riesgo, pero el origen de la diabetes depende del tipo y de varios factores.
+      </p>
+    </section>
+
+    <!-- Enfermedades del páncreas -->
+    <section class="bg-light p-4 rounded shadow mb-5 wow fadeIn" data-wow-delay="0.3s">
+      <h2 class="h3 text-primary mb-3">¿Una enfermedad del páncreas puede causar diabetes?</h2>
+
+      <p>
+        Sí, la relación también funciona en sentido contrario. Cuando una enfermedad daña el páncreas, puede afectar su capacidad de producir insulina.
+      </p>
+
+      <p>
+        Un ejemplo es la <strong>pancreatitis</strong>, que es la inflamación del páncreas. Si se vuelve crónica, la inflamación puede dañar progresivamente el tejido del páncreas y afectar los islotes, que son grupos de células encargadas de producir hormonas como la insulina y el glucagón. Algo parecido puede ocurrir después de ciertas cirugías del páncreas: cuando se extirpa por completo, se desarrolla diabetes porque el organismo pierde su capacidad de producir insulina. Si se retira solo una parte, el riesgo depende, entre otros factores, de cuánto tejido se haya extirpado y de la función pancreática que se conserve.
+      </p>
+
+      <p class="mb-0">
+        A la diabetes que surge como consecuencia de una enfermedad del páncreas se le llama <strong>diabetes pancreatogénica o tipo 3c</strong>. A veces se confunde con la tipo 2 y por eso es importante identificar su origen, así el tratamiento puede considerar tanto el control de la glucosa como la enfermedad pancreática que la causa.
+      </p>
+    </section>
+
+    <!-- Cuidado de la salud -->
+    <section class="p-4 rounded shadow mb-5 border wow fadeIn" data-wow-delay="0.35s">
+      <h2 class="h3 text-primary mb-3">Cómo puedes cuidar tu salud</h2>
+
+      <p>
+        No todos los tipos de diabetes se pueden prevenir; la tipo 1, por ejemplo, hoy no se puede prevenir. En cambio, la tipo 2 sí puede retrasarse o evitarse en muchos casos con hábitos como estos:
+      </p>
+
+      <ul class="mb-0">
+        <li class="mb-2">Mantener un peso saludable y una vida activa.</li>
+
+        <li class="mb-2">Llevar una alimentación saludable.</li>
+
+        <li class="mb-2">Limitar el tabaco y el alcohol, que también cuidan a tu páncreas y a todo tu aparato digestivo.</li>
+
+        <li class="mb-2">Conocer tus factores de riesgo, como los antecedentes de diabetes en padres o hermanos.</li>
+
+        <li>Hacerte estudios de glucosa. Esto es importante porque la diabetes tipo 2 se desarrolla despacio y hay personas que no tienen síntomas.</li>
+      </ul>
+    </section>
+
+    <!-- Cierre -->
+    <section class="bg-light p-4 rounded shadow mb-5 wow fadeIn" data-wow-delay="0.4s">
+      <h2 class="h3 text-primary mb-3">Lo que conviene recordar</h2>
+
+      <p>
+        Tu páncreas no solo te ayuda a digerir, también produce las hormonas que regulan tu glucosa. La diabetes puede aparecer cuando ese mecanismo cambia, ya sea porque se produce poca insulina, porque el cuerpo no la aprovecha bien o porque una enfermedad daña el órgano. Si tienes diabetes o factores de riesgo, consulta con un profesional de la salud para conocer qué medidas son adecuadas para ti.
+      </p>
+
+      <p class="mb-0">
+        En el Centro de Investigación y Gastroenterología (CIG), te invitamos a informarte y cuidar tu salud digestiva mediante una valoración médica oportuna.
+      </p>
+    </section>
+
+     <!-- CTA -->
+    <div class="container my-5">
+      <div class="row text-center">
+        <h3 class="mb-3">¿Quieres <strong>orientación</strong> sobre enfermedades del hígado?</h3>
+        <p class="mb-4">Escríbenos por WhatsApp.</p>
+
+        <div class="col-md-6 mb-3">
+          <a href="https://wa.me/525565430983"
+             target="_blank"
+             class="btn btn-whatsapp-custom btn-lg w-100"
+             onclick="gtag('event','click_whatsapp',{event_category:'contacto',event_label:'blog_pbc_durango'});">
+            WhatsApp · Durango
+          </a>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <a href="https://wa.me/525644071939"
+             target="_blank"
+             class="btn btn-whatsapp-custom btn-lg w-100"
+             onclick="gtag('event','click_whatsapp',{event_category:'contacto',event_label:'blog_pbc_universidad'});">
+            WhatsApp · Universidad
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Referencias -->
+    <section class="bg-secondary text-white p-4 rounded wow fadeIn" data-wow-delay="0.45s">
+      <h2 class="h4 text-white mb-3">REFERENCIAS</h2>
+
+      <ol class="mb-0" style="overflow-wrap: anywhere;">
+
+        <li class="mb-2">
+          NIH Noticias de Salud. El poder del páncreas.
+          <a class="text-white text-decoration-underline"
+             href="https://salud.nih.gov/recursos-de-salud/nih-noticias-de-salud/el-poder-del-pancreas"
+             target="_blank" rel="noopener noreferrer">
+            https://salud.nih.gov/recursos-de-salud/nih-noticias-de-salud/el-poder-del-pancreas
+          </a>
+        </li>
+
+        <li class="mb-2">
+          MedlinePlus. Diabetes.
+          <a class="text-white text-decoration-underline"
+             href="https://medlineplus.gov/spanish/ency/article/001214.htm"
+             target="_blank" rel="noopener noreferrer">
+            https://medlineplus.gov/spanish/ency/article/001214.htm
+          </a>
+        </li>
+
+        <li class="mb-2">
+          MedlinePlus. Mitos y realidades acerca de la diabetes.
+          <a class="text-white text-decoration-underline"
+             href="https://medlineplus.gov/spanish/ency/patientinstructions/000964.htm"
+             target="_blank" rel="noopener noreferrer">
+            https://medlineplus.gov/spanish/ency/patientinstructions/000964.htm
+          </a>
+        </li>
+
+        <li class="mb-2">
+          American Diabetes Association. La glucosa (azúcar) en sangre y la insulina en acción.
+          <a class="text-white text-decoration-underline"
+             href="https://diabetes.org/espanol/la-glucosa-y-la-insulina-en-accion"
+             target="_blank" rel="noopener noreferrer">
+            https://diabetes.org/espanol/la-glucosa-y-la-insulina-en-accion
+          </a>
+        </li>
+
+        <li class="mb-2">
+          Memorial Sloan Kettering Cancer Center. Información sobre los tratamientos de emergencia con glucagón.
+          <a class="text-white text-decoration-underline"
+             href="https://www.mskcc.org/es/cancer-care/patient-education/about-emergency-glucagon-treatments"
+             target="_blank" rel="noopener noreferrer">
+            https://www.mskcc.org/es/cancer-care/patient-education/about-emergency-glucagon-treatments
+          </a>
+        </li>
+
+        <li class="mb-2">
+          Centers for Disease Control and Prevention (CDC). Prevenir la diabetes tipo 2.
+          <a class="text-white text-decoration-underline"
+             href="https://www.cdc.gov/diabetes/es/prevention-type-2/prevenir-la-diabetes-tipo-2.html"
+             target="_blank" rel="noopener noreferrer">
+            https://www.cdc.gov/diabetes/es/prevention-type-2/prevenir-la-diabetes-tipo-2.html
+          </a>
+        </li>
+
+        <li class="mb-2">
+          Regulación de la glucosa en sangre en el cuerpo (UCSF)
+          <a class="text-white text-decoration-underline"
+             href="https://diabetesteachingcenter.ucsf.edu/content/blood-glucose-regulation-in-the-body"
+             target="_blank" rel="noopener noreferrer">
+            https://diabetesteachingcenter.ucsf.edu/content/blood-glucose-regulation-in-the-body
+          </a>
+        </li>
+
+        <li>
+          Durán Martínez M. Diabetes mellitus asociada a enfermedad exocrina del páncreas. Información para pacientes. Sociedad Española de Endocrinología y Nutrición, 2024.
+          <a class="text-white text-decoration-underline"
+             href="https://www.seen.es/documentos/verDocumento/pacientes-diabetes-exocrina-pancreas"
+             target="_blank" rel="noopener noreferrer">
+            https://www.seen.es/documentos/verDocumento/pacientes-diabetes-exocrina-pancreas
+          </a>
+        </li>
+
+      </ol>
+    </section>
+
+  </div>
+</div>
+
+{% endblock %}
