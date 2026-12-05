@@ -1,4 +1,4 @@
-from flask import Blueprint, render_template
+from flask import Blueprint, app, render_template
 
 # Crear un Blueprint para las rutas del blog
 blog_bp = Blueprint('blog', __name__)
@@ -495,3 +495,11 @@ def que_tiene_que_ver_el_pancreas_con_la_diabetes():
         'blog_content/blog/que_tiene_que_ver_el_pancreas_con_la_diabetes.html',
         canonical_url="https://higadograso.mx/blog/que_tiene_que_ver_el_pancreas_con_la_diabetes"
     )
+
+@blog_bp.route('/blog/nuevo_fibroscan_630_expert_hipertension_portal.html')
+def nuevo_fibroscan_630_expert_hipertension_portal():
+    return render_template(
+        'blog_content/blog/nuevo_fibroscan_630_expert_hipertension_portal.html',
+        canonical_url="https://higadograso.mx/blog/nuevo_fibroscan_630_expert_hipertension_portal"
+    )
+
